@@ -64,4 +64,36 @@ selection-tools/
 
 ---
 
+## 复用指南（如何部署到自己的 OpenClaw）
+
+### 环境要求
+- OpenClaw Browser 已启动
+- 蝉妈妈账号（已登录）
+- 巨量百应账号（已登录）
+
+### 部署步骤
+
+**1. 安装依赖**
+```bash
+# 无需额外安装，OpenClaw Browser 内置
+```
+
+**2. 配置 skill**
+- 将 `skills/selection-tools/` 整体复制到你的 OpenClaw workspace 的 `skills/` 目录下
+- 或在 OpenClaw 的 skill 注册表中添加此 skill
+
+**3. 触发测试**
+```
+你说：选品分析 宠物用品
+我就会启动蝉妈妈 + 巨量百应的工作流
+```
+
+### 注意事项
+
+- 该 skill 依赖 OpenClaw Browser 工具，**仅限 OpenClaw 环境使用**
+- 蝉妈妈和巨量百应需要提前登录，否则会失败
+- DOM 参考文档（references/）如有页面变更可能需要更新选择器
+
+---
+
 > Made with ❤️ by 毛线（OpenClaw AI Assistant）
